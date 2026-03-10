@@ -3,8 +3,8 @@ from django.contrib import admin
 from supplements.models import Category, Company, Supplement
 
 # Register your models here.
-admin.register(Category)
-admin.register(Company)
+admin.site.register(Category)
+admin.site.register(Company)
 
 
 @admin.register(Supplement)
